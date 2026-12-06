@@ -183,9 +183,14 @@ public final class ConverterSelector implements PluginSelectorLike<ConverterName
     /**
      * Factory that creates a {@link ConverterSelector} from a {@link JsonNode}.
      */
-    static ConverterSelector unmarshall(final JsonNode node,
+    static ConverterSelector unmarshall(final JsonNode jsonNode,
                                         final JsonNodeUnmarshallContext context) {
-        return parse(node.stringOrFail());
+        Objects.requireNonNull(jsonNode, "jsonNode");
+        Objects.requireNonNull(context, "context");
+
+        return parse(
+            jsonNode.stringOrFail()
+        );
     }
 
     private JsonNode marshall(final JsonNodeMarshallContext context) {
