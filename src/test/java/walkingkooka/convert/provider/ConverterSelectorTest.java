@@ -29,8 +29,8 @@ import walkingkooka.plugin.PluginSelectorLikeTesting;
 import walkingkooka.plugin.ProviderContext;
 import walkingkooka.plugin.ProviderContexts;
 import walkingkooka.text.CharSequences;
-import walkingkooka.tree.json.JsonNode;
 import walkingkooka.tree.json.marshall.JsonNodeUnmarshallContext;
+import walkingkooka.tree.json.marshall.JsonNodeUnmarshaller;
 
 import java.util.List;
 
@@ -515,12 +515,8 @@ public final class ConverterSelectorTest implements PluginSelectorLikeTesting<Co
     }
 
     @Override
-    public ConverterSelector unmarshall(final JsonNode json,
-                                        final JsonNodeUnmarshallContext context) {
-        return ConverterSelector.unmarshall(
-            json,
-            context
-        );
+    public JsonNodeUnmarshaller<ConverterSelector, JsonNodeUnmarshallContext> createJsonNodeUnmarshaller() {
+        return ConverterSelector::unmarshall;
     }
 
     @Override

@@ -27,8 +27,8 @@ import walkingkooka.reflect.JavaVisibility;
 import walkingkooka.reflect.MethodAttributes;
 import walkingkooka.reflect.ThrowableTesting;
 import walkingkooka.text.CaseKind;
-import walkingkooka.tree.json.JsonNode;
 import walkingkooka.tree.json.marshall.JsonNodeUnmarshallContext;
+import walkingkooka.tree.json.marshall.JsonNodeUnmarshaller;
 
 import java.util.Arrays;
 import java.util.Set;
@@ -88,13 +88,12 @@ final public class ConverterNameTest implements PluginNameTesting<ConverterName>
     }
 
     @Override
-    public Class<ConverterName> type() {
-        return ConverterName.class;
+    public JsonNodeUnmarshaller<ConverterName, JsonNodeUnmarshallContext> createJsonNodeUnmarshaller() {
+        return ConverterName::unmarshall;
     }
 
     @Override
-    public ConverterName unmarshall(final JsonNode from,
-                                    final JsonNodeUnmarshallContext context) {
-        return ConverterName.unmarshall(from, context);
+    public Class<ConverterName> type() {
+        return ConverterName.class;
     }
 }
