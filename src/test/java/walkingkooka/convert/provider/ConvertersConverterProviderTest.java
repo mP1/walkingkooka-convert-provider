@@ -500,6 +500,15 @@ public final class ConvertersConverterProviderTest implements ConverterProviderT
     }
 
     @Test
+    public void testConverterToSemiColonStringList() {
+        this.converterAndCheck(
+            ConverterSelector.parse("to-semi-colon-string-list"),
+            CONTEXT,
+            Converters.toSemiColonStringList()
+        );
+    }
+    
+    @Test
     public void testConverterToText() {
         this.converterAndCheck(
             ConverterSelector.parse("to-text"),
@@ -623,6 +632,7 @@ public final class ConvertersConverterProviderTest implements ConverterProviderT
                 "  https://github.com/mP1/walkingkooka-convert-provider/Converter/to-multi-line-text to-multi-line-text\n" +
                 "  https://github.com/mP1/walkingkooka-convert-provider/Converter/to-pipe-string-list to-pipe-string-list\n" +
                 "  https://github.com/mP1/walkingkooka-convert-provider/Converter/to-properties to-properties\n" +
+                "  https://github.com/mP1/walkingkooka-convert-provider/Converter/to-semi-colon-string-list to-semi-colon-string-list\n" +
                 "  https://github.com/mP1/walkingkooka-convert-provider/Converter/to-text to-text\n" +
                 "  https://github.com/mP1/walkingkooka-convert-provider/Converter/to-tsv-string-list to-tsv-string-list\n" +
                 "  https://github.com/mP1/walkingkooka-convert-provider/Converter/to-value to-value\n"
