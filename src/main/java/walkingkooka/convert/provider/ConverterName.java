@@ -933,6 +933,16 @@ final public class ConverterName implements PluginNameLike<ConverterName> {
         Converters::toProperties
     );
 
+    private final static String TO_SEMI_COLON_STRING_LIST_STRING = "to-semi-colon-string-list";
+
+    /**
+     * The name of the {@link Converter} returned by {@link Converters#toSemiColonStringList()}
+     */
+    public final static ConverterName TO_SEMI_COLON_STRING_LIST = registerConstantName(
+        TO_SEMI_COLON_STRING_LIST_STRING,
+        Converters::toSemiColonStringList
+    );
+
     private final static String TO_TEXT_STRING = "to-text";
 
     /**
