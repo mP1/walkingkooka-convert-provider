@@ -743,6 +743,16 @@ final public class ConverterName implements PluginNameLike<ConverterName> {
         TEXT_TO_PATH_STRING,
         Converters::textToPath
     );
+
+    private final static String TEXT_TO_PIPE_STRING_LIST_STRING = "text-to-pipe-string-list";
+
+    /**
+     * The name of the {@link Converter} returned by {@link Converters#textToPipeStringList()}
+     */
+    public final static ConverterName TEXT_TO_PIPE_STRING_LIST = registerConstantName(
+        TEXT_TO_PIPE_STRING_LIST_STRING,
+        Converters::textToPipeStringList
+    );
     
     private final static String TEXT_TO_PROPERTIES_STRING = "text-to-properties";
 
@@ -1130,6 +1140,9 @@ final public class ConverterName implements PluginNameLike<ConverterName> {
                 break;
             case TEXT_TO_NUMBER_LIST_STRING:
                 converterName = TEXT_TO_NUMBER_LIST;
+                break;
+            case TEXT_TO_PIPE_STRING_LIST_STRING:
+                converterName = TEXT_TO_PIPE_STRING_LIST;
                 break;
             case TEXT_TO_PROPERTIES_STRING:
                 converterName = TEXT_TO_PROPERTIES;
