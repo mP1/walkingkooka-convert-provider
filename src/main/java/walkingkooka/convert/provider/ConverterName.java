@@ -764,6 +764,16 @@ final public class ConverterName implements PluginNameLike<ConverterName> {
         Converters::textToProperties
     );
 
+    private final static String TEXT_TO_SEMI_COLON_STRING_LIST_STRING = "text-to-semi-colon-string-list";
+
+    /**
+     * The name of the {@link Converter} returned by {@link Converters#textToSemiColonStringList()}
+     */
+    public final static ConverterName TEXT_TO_SEMI_COLON_STRING_LIST = registerConstantName(
+        TEXT_TO_SEMI_COLON_STRING_LIST_STRING,
+        Converters::textToSemiColonStringList
+    );
+
     private final static String TEXT_TO_STRING_LIST_STRING = "text-to-string-list";
 
     /**

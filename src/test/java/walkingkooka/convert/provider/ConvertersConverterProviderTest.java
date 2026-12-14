@@ -382,6 +382,15 @@ public final class ConvertersConverterProviderTest implements ConverterProviderT
     }
 
     @Test
+    public void testConverterTextToSemiColonStringList() {
+        this.converterAndCheck(
+            ConverterSelector.parse("text-to-semi-colon-string-list"),
+            CONTEXT,
+            Converters.textToSemiColonStringList()
+        );
+    }
+
+    @Test
     public void testConverterTextToTsvStringList() {
         this.converterAndCheck(
             ConverterSelector.parse("text-to-tsv-string-list"),
@@ -588,6 +597,7 @@ public final class ConvertersConverterProviderTest implements ConverterProviderT
                 "  https://github.com/mP1/walkingkooka-convert-provider/Converter/text-to-path text-to-path\n" +
                 "  https://github.com/mP1/walkingkooka-convert-provider/Converter/text-to-pipe-string-list text-to-pipe-string-list\n" +
                 "  https://github.com/mP1/walkingkooka-convert-provider/Converter/text-to-properties text-to-properties\n" +
+                "  https://github.com/mP1/walkingkooka-convert-provider/Converter/text-to-semi-colon-string-list text-to-semi-colon-string-list\n" +
                 "  https://github.com/mP1/walkingkooka-convert-provider/Converter/text-to-string-list text-to-string-list\n" +
                 "  https://github.com/mP1/walkingkooka-convert-provider/Converter/text-to-tsv-string-list text-to-tsv-string-list\n" +
                 "  https://github.com/mP1/walkingkooka-convert-provider/Converter/text-to-zone-offset text-to-zone-offset\n" +
