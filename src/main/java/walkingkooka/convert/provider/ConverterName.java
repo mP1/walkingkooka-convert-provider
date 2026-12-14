@@ -912,6 +912,16 @@ final public class ConverterName implements PluginNameLike<ConverterName> {
         TO_MULTI_LINE_TEXT_STRING,
         Converters::toMultiLineText
     );
+
+    private final static String TO_PIPE_STRING_LIST_STRING = "to-pipe-string-list";
+
+    /**
+     * The name of the {@link Converter} returned by {@link Converters#toPipeStringList()} ()}.
+     */
+    public final static ConverterName TO_PIPE_STRING_LIST = registerConstantName(
+        TO_PIPE_STRING_LIST_STRING,
+        Converters::toPipeStringList
+    );
     
     private final static String TO_PROPERTIES_STRING = "to-properties";
 

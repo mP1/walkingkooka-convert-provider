@@ -482,6 +482,15 @@ public final class ConvertersConverterProviderTest implements ConverterProviderT
     }
 
     @Test
+    public void testConverterToPipeStringList() {
+        this.converterAndCheck(
+            ConverterSelector.parse("to-pipe-string-list"),
+            CONTEXT,
+            Converters.toPipeStringList()
+        );
+    }
+
+    @Test
     public void testConverterToProperties() {
         this.converterAndCheck(
             ConverterSelector.parse("to-properties"),
@@ -612,6 +621,7 @@ public final class ConvertersConverterProviderTest implements ConverterProviderT
                 "  https://github.com/mP1/walkingkooka-convert-provider/Converter/to-locale to-locale\n" +
                 "  https://github.com/mP1/walkingkooka-convert-provider/Converter/to-locale-language-tag to-locale-language-tag\n" +
                 "  https://github.com/mP1/walkingkooka-convert-provider/Converter/to-multi-line-text to-multi-line-text\n" +
+                "  https://github.com/mP1/walkingkooka-convert-provider/Converter/to-pipe-string-list to-pipe-string-list\n" +
                 "  https://github.com/mP1/walkingkooka-convert-provider/Converter/to-properties to-properties\n" +
                 "  https://github.com/mP1/walkingkooka-convert-provider/Converter/to-text to-text\n" +
                 "  https://github.com/mP1/walkingkooka-convert-provider/Converter/to-tsv-string-list to-tsv-string-list\n" +
