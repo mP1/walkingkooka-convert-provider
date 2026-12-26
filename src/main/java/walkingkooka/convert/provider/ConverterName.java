@@ -74,7 +74,7 @@ final public class ConverterName implements PluginNameLike<ConverterName> {
             name,
             (p) -> {
                 if (false == p.isEmpty()) {
-                    throw new IllegalArgumentException("Expected no parameters got " + p.size() + "=" + p);
+                    throw new IllegalArgumentException("Invalid parameter count " + p.size() + " != 0");
                 }
 
                 return converter.get();
